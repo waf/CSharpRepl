@@ -42,7 +42,7 @@
     <PackageReference Include="Microsoft.Extensions.AI.Abstractions" />
     <PackageReference Include="Microsoft.Extensions.AI.OpenAI" />
     <PackageReference Include="PrettyPrompt" />
-    <PackageReference Include="Spectre.Console.Cli" />
+    <PackageReference Include="Spectre.Console" />
     <PackageReference Include="Spectre.Console.Ansi" />
     <PackageReference Include="System.IO.Abstractions" />
     <PackageReference Include="System.Configuration.ConfigurationManager" />
